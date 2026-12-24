@@ -39,7 +39,7 @@
     "dotenv": "^17.2.3",
     "fastify": "^5.6.1",
     "lucide-react": "^0.544.0",
-    "mysql2": "^3.15.0",
+    "mysql2": "^3.25.0",
     "pg": "^8.16.3",
     "pg-logical-replication": "2.5.0",
     "react": "^19.1.1",
